@@ -1,4 +1,4 @@
-# .. and ... : go up one or two directories
+# .. , ... and .... : go up one, two or three directories
 
 ..() {
     cd -- .. || return
@@ -6,4 +6,8 @@
 
 ...() {
     cd -- ../.. || return
+}
+
+....() {
+    cd -- ../../.. || return
 }
