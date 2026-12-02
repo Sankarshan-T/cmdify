@@ -1,11 +1,12 @@
 # biggest: list the largest files/folders in the current directory (default 10)
+
 biggest() {
     local n="${1:-10}" out count
     case "$n" in
         ''|*[!0-9]*)
             echo "usage: biggest [count]" >&2
             return 1
-            ;;
+        ;;
     esac
     out="$(du -sh -- ./* ./.[!.]* 2>/dev/null | sort -rh | head -n "$n")"
     if [ -z "$out" ]; then

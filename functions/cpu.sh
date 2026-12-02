@@ -1,4 +1,5 @@
 # cpu: show current CPU usage (measured over one second)
+
 cpu() {
     local a b idle1 total1 idle2 total2 d_idle d_total
     read -r _ a b c idle1 d e f g _ < /proc/stat

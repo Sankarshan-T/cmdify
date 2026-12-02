@@ -1,4 +1,5 @@
 # myip: show your public ip address
+
 myip() {
     local url ip
     for url in https://icanhazip.com https://api.ipify.org https://ifconfig.me/ip; do

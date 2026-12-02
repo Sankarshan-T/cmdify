@@ -1,4 +1,5 @@
 # mkcd command: make directory with cd'ing into it
+
 mkcd() {
     if [ $# -ne 1 ]; then
         echo "usage: mkcd <directory>" >&2

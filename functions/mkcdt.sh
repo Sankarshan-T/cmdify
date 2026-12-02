@@ -1,4 +1,5 @@
 # mkcdt: create a temporary directory and cd into it
+
 mkcdt() {
     local dir
     dir="$(mktemp -d "${TMPDIR:-/tmp}/mkcdt.XXXXXX")" || {

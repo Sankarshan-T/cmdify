@@ -1,4 +1,5 @@
 # lf: list only files in the current directory add -a to include hidden ones too
+
 lf() {
     local all=0 f items=()
     [ "${1:-}" = "-a" ] && all=1

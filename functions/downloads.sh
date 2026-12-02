@@ -1,4 +1,5 @@
 # downloads: go to your downloads folder
+
 downloads() {
     local dir="$HOME/Downloads"
     if [ ! -d "$dir" ]; then

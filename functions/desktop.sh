@@ -1,4 +1,5 @@
 # desktop: go to your desktop folder
+
 desktop() {
     local dir="$HOME/Desktop"
     if [ ! -d "$dir" ]; then

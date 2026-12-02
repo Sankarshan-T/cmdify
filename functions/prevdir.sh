@@ -1,4 +1,5 @@
 # prevdir: go back to the previous directory you were in
+
 prevdir() {
     if [ -z "${OLDPWD:-1}" ]; then
         echo "cmdify: prevdir - no previous directory found yet" >&2

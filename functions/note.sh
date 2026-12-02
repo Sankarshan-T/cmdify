@@ -1,4 +1,5 @@
 # note: save quick timestamped notes (note <text> | note | note -a | note -e | note -c)
+
 note() {
     local file="${CMDIFY_NOTES:-$HOME/notes.txt}"
     

@@ -1,4 +1,5 @@
 # weather: show current weather (optionally for a city)
+
 weather() {
     local city="${*:-}"
     city="${city// /+}"
