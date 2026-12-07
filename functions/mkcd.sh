@@ -1,4 +1,4 @@
-# mkcd command: make directory with cd'ing into it
+# mkcd: make directory with cd'ing into it
 
 mkcd() {
     if [ $# -ne 1 ]; then
