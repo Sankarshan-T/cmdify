@@ -2,6 +2,15 @@
 ### boosts your terminal by adding a ton more commands to your terminal that you always wished for
 
 ## Installation:
+1. Download `cmdify-v1.0.0.tar.gz` from the Releases page.
+2. Run:
+
+       tar -xzf cmdify-v1.0.0.tar.gz -C ~
+       mv ~/cmdify ~/.cmdify
+       bash ~/.cmdify/install.sh
+       source ~/.bashrc
+
+3. Run `cmdify help` to see all commands.
 
 ## Commands
  - again        re-run the previous command, showing what it is first
@@ -50,4 +59,14 @@
 -  speedtest    quick download and latency test
 - .. , ..., ...., ....., ......  go up one, two, three, four or five directories
 
-**Note: the comments in the files are written by me so that i can remember which file does what and the algorithm uses these comments for a part of the docs**
+## Uninstall
+
+    bash ~/.cmdify/uninstall.sh
+
+Then open a new terminal.
+
+
+### Notes
+- : the comments in the files are written by me so that i can remember which file does what and the algorithm uses these comments for a part of the docs**
+- Some commands share names with real programs (base64, ld, pass, speedtest, hello).
+In your interactive shell the cmdify version wins; use `command <name>` for the original.
