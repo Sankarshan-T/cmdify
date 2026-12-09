@@ -68,7 +68,6 @@ Then open a new terminal.
 
 ### Notes
 - : the comments in the files are written by me so that i can remember which file does what and the algorithm uses these comments for a part of the docs**
-- Some commands share names with real programs (base64, ld, pass, speedtest, hello).
-In your interactive shell the cmdify version wins; use `command <name>` for the original.
+- also, some commands share names with programs (base64, ld, pass, speedtest, hello).
 
 ![alt text](image.png)
